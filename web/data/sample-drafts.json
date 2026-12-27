@@ -1,0 +1,2694 @@
+{
+  "schema": "fearless-series-prep-pack/v1",
+  "source": "sample-fixture",
+  "label": "Sample fixture. These clubs, drafts, and results are invented for the public demo. They are not GRID match data.",
+  "gameCount": 15,
+  "seriesCount": 6,
+  "teams": [
+    "Cedar Circuit",
+    "Harbor Lanterns",
+    "Millstone Five",
+    "Ridge Wardens"
+  ],
+  "champions": [
+    "Aatrox",
+    "Ahri",
+    "Akali",
+    "Alistar",
+    "Ambessa",
+    "Annie",
+    "Aphelios",
+    "Ashe",
+    "Aurora",
+    "Azir",
+    "Braum",
+    "Caitlyn",
+    "Camille",
+    "Corki",
+    "Draven",
+    "Ezreal",
+    "Galio",
+    "Gnar",
+    "Gragas",
+    "Hwei",
+    "Jax",
+    "Jayce",
+    "Jhin",
+    "Jinx",
+    "Kai'Sa",
+    "Kalista",
+    "K'Sante",
+    "LeBlanc",
+    "Lee Sin",
+    "Leona",
+    "Lucian",
+    "Lulu",
+    "Maokai",
+    "Miss Fortune",
+    "Nautilus",
+    "Neeko",
+    "Nidalee",
+    "Nocturne",
+    "Orianna",
+    "Ornn",
+    "Poppy",
+    "Rakan",
+    "Rell",
+    "Renata Glasc",
+    "Renekton",
+    "Rumble",
+    "Sejuani",
+    "Senna",
+    "Sivir",
+    "Skarner",
+    "Smolder",
+    "Sylas",
+    "Taliyah",
+    "Thresh",
+    "Tristana",
+    "Varus",
+    "Vi",
+    "Viego",
+    "Viktor",
+    "Wukong",
+    "Xayah",
+    "Xin Zhao",
+    "Yasuo",
+    "Yone",
+    "Zeri",
+    "Ziggs",
+    "Zyra"
+  ],
+  "games": [
+    {
+      "seriesId": "sample-s1",
+      "gameId": "sample-s1-g1",
+      "gameNumber": 1,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Braum"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Renekton"
+        }
+      ],
+      "firstTower": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s1",
+      "gameId": "sample-s1-g2",
+      "gameNumber": 2,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "RW",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Corki"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Nocturne"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Taliyah"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Yone"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Nidalee"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Gnar"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Viktor"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Wukong"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Lucian"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Jhin"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Alistar"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Kai'Sa"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Rakan"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Ornn"
+        }
+      ],
+      "firstTower": {
+        "teamId": "RW",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s1",
+      "gameId": "sample-s1-g3",
+      "gameNumber": 3,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Smolder"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Zeri"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Neeko"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Senna"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Hwei"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Sylas"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ezreal"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Aphelios"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Lulu"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Sivir"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Tristana"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Jinx"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Draven"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Caitlyn"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Annie"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Akali"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Ziggs"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Galio"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Gragas"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Ambessa"
+        }
+      ],
+      "firstTower": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "RW",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s2",
+      "gameId": "sample-s2-g1",
+      "gameNumber": 1,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Renekton"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Braum"
+        }
+      ],
+      "firstTower": {
+        "teamId": "HL",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s2",
+      "gameId": "sample-s2-g2",
+      "gameNumber": 2,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "RW",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Corki"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Nocturne"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Yone"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Taliyah"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Viktor"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Gnar"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Nidalee"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Wukong"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Lucian"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jhin"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Kai'Sa"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Alistar"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Ornn"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Rakan"
+        }
+      ],
+      "firstTower": {
+        "teamId": "RW",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s3",
+      "gameId": "sample-s3-g1",
+      "gameNumber": 1,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Braum"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Renekton"
+        }
+      ],
+      "firstTower": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s3",
+      "gameId": "sample-s3-g2",
+      "gameNumber": 2,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "MF",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Corki"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Nocturne"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Taliyah"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Yone"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Nidalee"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Viktor"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Gnar"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Wukong"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lucian"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Jhin"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Alistar"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Rakan"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Kai'Sa"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ornn"
+        }
+      ],
+      "firstTower": {
+        "teamId": "MF",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s3",
+      "gameId": "sample-s3-g3",
+      "gameNumber": 3,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Zeri"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Smolder"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Neeko"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Hwei"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Senna"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Sylas"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ezreal"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lulu"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Aphelios"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Tristana"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Sivir"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Jinx"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Caitlyn"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Draven"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Akali"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Annie"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Galio"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ziggs"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "HL",
+          "champion": "Ambessa"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Gragas"
+        }
+      ],
+      "firstTower": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s4",
+      "gameId": "sample-s4-g1",
+      "gameNumber": 1,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "CC",
+          "name": "Cedar Circuit",
+          "side": "blue"
+        },
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "RW",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Braum"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Renekton"
+        }
+      ],
+      "firstTower": {
+        "teamId": "RW",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "RW",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s4",
+      "gameId": "sample-s4-g2",
+      "gameNumber": 2,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "CC",
+          "name": "Cedar Circuit",
+          "side": "blue"
+        },
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "CC",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Nocturne"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Corki"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Taliyah"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Yone"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Viktor"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Wukong"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Gnar"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Nidalee"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Lucian"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Jhin"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Alistar"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Kai'Sa"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "CC",
+          "champion": "Ornn"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "RW",
+          "champion": "Rakan"
+        }
+      ],
+      "firstTower": {
+        "teamId": "CC",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "RW",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s5",
+      "gameId": "sample-s5-g1",
+      "gameNumber": 1,
+      "patch": "sample-a",
+      "event": "Sample Invitational",
+      "teams": [
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "blue"
+        },
+        {
+          "id": "HL",
+          "name": "Harbor Lanterns",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "HL",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "MF",
+          "champion": "Renekton"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "HL",
+          "champion": "Braum"
+        }
+      ],
+      "firstTower": {
+        "teamId": "MF",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "HL",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s6",
+      "gameId": "sample-s6-g1",
+      "gameNumber": 1,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "RW",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Azir"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Vi"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Kalista"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Ashe"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Rumble"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Aurora"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Skarner"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Xin Zhao"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Sejuani"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Rell"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ahri"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "K'Sante"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Varus"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Renekton"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Braum"
+        }
+      ],
+      "firstTower": {
+        "teamId": "RW",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "RW",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s6",
+      "gameId": "sample-s6-g2",
+      "gameNumber": 2,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "MF",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Corki"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Nocturne"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Yone"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Taliyah"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Viktor"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lee Sin"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Gnar"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Wukong"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Nidalee"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Lucian"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jhin"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Kai'Sa"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Alistar"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Rakan"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ornn"
+        }
+      ],
+      "firstTower": {
+        "teamId": "MF",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "RW",
+        "side": "blue",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s6",
+      "gameId": "sample-s6-g3",
+      "gameNumber": 3,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "blue",
+      "winnerTeamId": "RW",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Smolder"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Zeri"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Senna"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Neeko"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Sylas"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Hwei"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Ezreal"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Aphelios"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Sivir"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Lulu"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jinx"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Tristana"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Draven"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Caitlyn"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Annie"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Akali"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ziggs"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Galio"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Gragas"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Ambessa"
+        }
+      ],
+      "firstTower": {
+        "teamId": "RW",
+        "side": "blue",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "MF",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    },
+    {
+      "seriesId": "sample-s6",
+      "gameId": "sample-s6-g4",
+      "gameNumber": 4,
+      "patch": "sample-b",
+      "event": "Sample Cup",
+      "teams": [
+        {
+          "id": "RW",
+          "name": "Ridge Wardens",
+          "side": "blue"
+        },
+        {
+          "id": "MF",
+          "name": "Millstone Five",
+          "side": "red"
+        }
+      ],
+      "winnerSide": "red",
+      "winnerTeamId": "MF",
+      "draft": [
+        {
+          "sequence": 1,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Zyra"
+        },
+        {
+          "sequence": 2,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Viego"
+        },
+        {
+          "sequence": 3,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Xayah"
+        },
+        {
+          "sequence": 4,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Renata Glasc"
+        },
+        {
+          "sequence": 5,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "LeBlanc"
+        },
+        {
+          "sequence": 6,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Yasuo"
+        },
+        {
+          "sequence": 7,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Nautilus"
+        },
+        {
+          "sequence": 8,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Jax"
+        },
+        {
+          "sequence": 9,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Orianna"
+        },
+        {
+          "sequence": 10,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Leona"
+        },
+        {
+          "sequence": 11,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Camille"
+        },
+        {
+          "sequence": 12,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Thresh"
+        },
+        {
+          "sequence": 13,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Senna"
+        },
+        {
+          "sequence": 14,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Aatrox"
+        },
+        {
+          "sequence": 15,
+          "kind": "ban",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Miss Fortune"
+        },
+        {
+          "sequence": 16,
+          "kind": "ban",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Akali"
+        },
+        {
+          "sequence": 17,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Poppy"
+        },
+        {
+          "sequence": 18,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Maokai"
+        },
+        {
+          "sequence": 19,
+          "kind": "pick",
+          "side": "blue",
+          "teamId": "RW",
+          "champion": "Jayce"
+        },
+        {
+          "sequence": 20,
+          "kind": "pick",
+          "side": "red",
+          "teamId": "MF",
+          "champion": "Annie"
+        }
+      ],
+      "firstTower": {
+        "teamId": "MF",
+        "side": "red",
+        "seconds": 840
+      },
+      "firstDrake": {
+        "teamId": "MF",
+        "side": "red",
+        "seconds": 360,
+        "drake": "Sample"
+      }
+    }
+  ]
+}

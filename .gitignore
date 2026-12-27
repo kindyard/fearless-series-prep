@@ -1,0 +1,16 @@
+# Sky's The Limit 2026 hackathon data: licensed, must not be committed
+stl-hackathon-2026-grid-starter/
+local-data/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Local GRID aggregate screenshot stays off the public repo
+docs/screenshots/local-grid-view.png

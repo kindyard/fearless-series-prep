@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rules-01",
+    "feature": "Verify Cloud9 x JetBrains rules",
+    "check": "Deadline, categories, video, repo, and GRID license recorded",
+    "passes": true
+  },
+  {
+    "id": "build-01",
+    "feature": "Fearless series prep desk",
+    "check": "Sample fixture loads and series board enforces lockouts",
+    "passes": true
+  },
+  {
+    "id": "data-01",
+    "feature": "Local GRID adapter",
+    "check": "Build scout pack without committing licensed data",
+    "passes": true
+  },
+  {
+    "id": "test-01",
+    "feature": "Automated tests",
+    "check": "Python and Node tests pass",
+    "passes": true
+  },
+  {
+    "id": "publish-01",
+    "feature": "Public repo and Pages",
+    "check": "Public GitHub repo and Pages URL if push succeeds",
+    "passes": false
+  }
+]

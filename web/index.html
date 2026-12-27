@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fearless Series Prep</title>
+  <meta name="description" content="A League of Legends draft desk for series prep: opponent pick and ban tendencies, sample sizes, and Fearless lockouts across a best-of series.">
+  <meta property="og:title" content="Fearless Series Prep">
+  <meta property="og:description" content="Scout draft tendencies with the sample size beside every rate, then plan a Fearless series without losing track of locked champions.">
+  <meta property="og:image" content="og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#scout">Skip to scouting</a>
+  <header class="top">
+    <div>
+      <p class="kicker">League of Legends draft desk</p>
+      <h1>Fearless Series Prep</h1>
+      <p class="lede">See what an opponent keeps picking and banning, with the game count next to every rate. Then walk a best-of series and keep champions picked earlier locked out of later games.</p>
+    </div>
+    <div class="data-tools">
+      <p id="data-banner" class="banner" role="status">Loading the sample fixture…</p>
+      <p id="coverage" class="coverage"></p>
+      <div class="tool-row">
+        <button type="button" id="sample-btn">Use sample fixture</button>
+        <label class="file-label">Open a local scout pack
+          <input id="pack-input" type="file" accept="application/json,.json">
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="scout" aria-labelledby="scout-title">
+      <div class="section-head">
+        <h2 id="scout-title">Opponent tendencies</h2>
+        <p>Filter by side, game number, and patch. Game 3 and later is where a Fearless pool starts to thin.</p>
+      </div>
+      <form class="filters" onsubmit="return false">
+        <label>Team
+          <select id="team-select"></select>
+        </label>
+        <label>Side
+          <select id="side-select">
+            <option value="">Both sides</option>
+            <option value="blue">Blue</option>
+            <option value="red">Red</option>
+          </select>
+        </label>
+        <label>Game in series
+          <select id="game-select">
+            <option value="">All games</option>
+            <option value="1">Game 1</option>
+            <option value="2">Game 2</option>
+            <option value="3+">Game 3 or later</option>
+          </select>
+        </label>
+        <label>Patch
+          <select id="patch-select"></select>
+        </label>
+      </form>
+      <p id="sample-size" class="sample-size"></p>
+      <ul id="insights" class="insights"></ul>
+
+      <div class="tables">
+        <article>
+          <h3>Champions they picked</h3>
+          <table>
+            <thead>
+              <tr><th>Champion</th><th>Games</th><th>Pick rate</th><th>Wins when picked</th></tr>
+            </thead>
+            <tbody id="picks-body"></tbody>
+          </table>
+        </article>
+        <article>
+          <h3>Champions they banned</h3>
+          <table>
+            <thead>
+              <tr><th>Champion</th><th>Games</th><th>Ban rate</th></tr>
+            </thead>
+            <tbody id="bans-body"></tbody>
+          </table>
+        </article>
+        <article>
+          <h3>Champions banned against them</h3>
+          <table>
+            <thead>
+              <tr><th>Champion</th><th>Games</th><th>Rate</th></tr>
+            </thead>
+            <tbody id="against-body"></tbody>
+          </table>
+        </article>
+        <article>
+          <h3>Game 1 picks compared with game 3+</h3>
+          <table>
+            <thead>
+              <tr><th>Champion</th><th>Game 1</th><th>Game 3+</th></tr>
+            </thead>
+            <tbody id="shift-body"></tbody>
+          </table>
+        </article>
+      </div>
+    </section>
+
+    <section id="board" aria-labelledby="board-title">
+      <div class="section-head">
+        <h2 id="board-title">Series board</h2>
+        <p>Actions follow the professional order: six opening bans, six picks, four bans, four picks. A champion picked in an earlier completed game cannot be used later in the series.</p>
+      </div>
+      <div class="filters">
+        <label>Blue side
+          <select id="blue-select"></select>
+        </label>
+        <label>Red side
+          <select id="red-select"></select>
+        </label>
+        <label>First ban
+          <select id="first-side-select">
+            <option value="blue">Blue side bans first</option>
+            <option value="red">Red side bans first</option>
+          </select>
+        </label>
+      </div>
+      <div id="game-tabs" class="tabs" role="group" aria-label="Game in the planned series"></div>
+      <p id="turn-line" class="turn"></p>
+      <p id="locked-line" class="locked-line"></p>
+      <p id="board-message" class="board-message" role="alert"></p>
+      <div class="board-layout">
+        <ol id="draft-slots" class="slots"></ol>
+        <div>
+          <div class="board-actions">
+            <button type="button" id="undo-btn">Undo last action</button>
+            <button type="button" id="reset-game-btn">Clear this game</button>
+            <button type="button" id="reset-series-btn">Clear series</button>
+            <button type="button" id="save-btn">Save plan</button>
+          </div>
+          <div id="champion-pool" class="pool" aria-label="Champion pool"></div>
+          <div id="suggestions" class="suggestions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for pre-match draft prep. The public demo uses an invented sample. Official GRID files stay on the machine that downloaded them and are not published with this site.</p>
+    <p>League of Legends and champion names belong to Riot Games. This project is not endorsed by Riot Games.</p>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
