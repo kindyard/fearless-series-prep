@@ -80,8 +80,8 @@ PyCharm 2025.3 Community (build PY-253.28294.336) inspected the Python and front
 
 ## Links to fill in
 
-- Code: pending public repository
-- Demo: pending GitHub Pages
+- Code: https://github.com/kindyard/fearless-series-prep
+- Demo: https://kindyard.github.io/fearless-series-prep/web/
 - Video: not recorded. Rules ask for a public YouTube video under 3 minutes that shows the project working. Human narration is not stated as a requirement.
 
 ## Demo video script (about 2 minutes 20 seconds)

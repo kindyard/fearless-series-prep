@@ -27,6 +27,6 @@
     "id": "publish-01",
     "feature": "Public repo and Pages",
     "check": "Public GitHub repo and Pages URL if push succeeds",
-    "passes": false
+    "passes": true
   }
 ]
